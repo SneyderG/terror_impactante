@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Terrorplate';
+    src: url("../assets/Terrorplate.ttf");
+}
+
+body{
+
+    font-family: 'Terrorplate' ;
+}

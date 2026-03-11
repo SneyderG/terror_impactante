@@ -1,6 +1,7 @@
 import React from 'react'
 import { Header } from '../components/Header'
 import { BannerInicio } from '../components/BannerInicio'
+import { ListaPopular } from '../components/ListaPopular'
 
 export const Home = () => {
   return (
@@ -16,7 +17,8 @@ export const Home = () => {
       >
 
         <Header />
-        <BannerInicio    />
+        <BannerInicio />
+        <ListaPopular/>
       </div>
     </>
   )
