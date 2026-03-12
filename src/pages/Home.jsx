@@ -17,8 +17,9 @@ export const Home = () => {
       >
 
         <Header />
-        <BannerInicio />
-        <ListaPopular/>
+        <BannerInicio 
+          categoria="Terror" titulo="Haunted" usuario="1058" temporada="#7 temporadas" formato="TV-ME" popular="#1 En Show colombia" />
+        <ListaPopular />
       </div>
     </>
   )

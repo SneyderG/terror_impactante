@@ -1,4 +1,6 @@
-export const ListaPopular = () => {
+import { CardPopular } from "./CardPopular";
+
+export const ListaPopular = ({ image = [] })  => {
     return (
         <>
             <div className="container mt-5">
@@ -6,6 +8,11 @@ export const ListaPopular = () => {
 
                 <div className="d-flex gap-2">
 
+                    <CardPopular/>
+                    <CardPopular/>
+                    <CardPopular/>
+                    <CardPopular/>
+{/* 
                     <div className="position-relative">
                         <img className="rounded-3" width="200" height="150" src="./public/terror2.jpg" alt="" class="border border-3 rounded-3" />
                         <span style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }} className="position-absolute bottom-0 start-0 text-white p-2">
@@ -40,7 +47,7 @@ export const ListaPopular = () => {
                             HAUNTE HOUSE
                         </span>
                     </div>
-
+ */}
                 </div>
             </div>
         </>

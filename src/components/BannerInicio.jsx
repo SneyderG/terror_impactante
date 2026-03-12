@@ -1,5 +1,5 @@
 import "../stylesheests/fuentes.css"
-export const BannerInicio = () => {
+export const BannerInicio = ({categoria, titulo, usuario, temporada, formato, popular, descripcion, imagen }) => {
     return (
         <>
 
@@ -11,19 +11,19 @@ export const BannerInicio = () => {
                         <div className="d-flex flex-column justify-content-center h-100 gap-5">
                             <div>
                                 <div>
-                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>Terror Original</p>
-                                    <h1 style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>Haunted👻</h1>
+                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>{categoria}</p>
+                                    <h1 style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>{titulo}</h1>
                                 </div>
                                 <div className="d-flex gap-2">
-                                    <p style={{ color: "#ffffff" , fontFamily:"'Terrorplate'", }}>2057</p>
-                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>89season</p>
-                                    <button className="btn btn-outline-secondary" type="submit">TV-MA</button>
+                                    <p style={{ color: "#ffffff" , fontFamily:"'Terrorplate'", }}>{usuario}</p>
+                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>{temporada}</p>
+                                    <button className="btn btn-outline-secondary" type="submit">{formato}</button>
                                 </div>
                                 <div className="mt-5">
-                                    <h3 style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>📺 #1 in TV Shows Today</h3>
+                                    <h3 style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>{popular}</h3>
                                 </div>
                                 <div className="mt-2">
-                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint optio ullam eos, inventore dolore doloremque quisquam dolor eligendi delectus, vel id ipsum eveniet! Voluptatum ab reprehenderit alias quo laudantium. Quibusdam?</p>
+                                    <p style={{ color: "#ffffff", fontFamily:"'Terrorplate'", }}>{descripcion}</p>
                                 </div>
                                 <div className="d-flex gap-4">
 
