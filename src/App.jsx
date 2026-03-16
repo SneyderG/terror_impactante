@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { BannerInicio } from './components/BannerInicio'
 import { ListaPopular } from './components/ListaPopular'
 import { Misterio } from './components/Misterio'
+import { Terror } from './components/Terror'
 
 
 
@@ -20,6 +21,7 @@ export const App = () => {
         
         <Routes>
           <Route path="/misterio" element={<Misterio />} />
+          <Route path="/terror" element={<Terror />} />
           <Route path="/" element={<Home />} />
         </Routes>
 

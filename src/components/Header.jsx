@@ -38,10 +38,10 @@ export const Header = () => {
                                 </ul>
                             </li>
                             <li className="nav-item">
-                                <Link className='nav-link' aria-current="page" to="/misterio"  style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }}>Misterio</Link>
+                                <Link className='nav-link' aria-current="page" to="/misterio"  style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }}>Terror</Link>
                             </li>
                             <li className="nav-item">
-                                <Link className='nav-link' to="/About" style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }} >FAQ</Link>
+                                <Link className='nav-link' to="/Terror" style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }} >Misterio</Link>
                             </li>
 
                         </ul>
