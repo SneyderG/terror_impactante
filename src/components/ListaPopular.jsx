@@ -6,7 +6,7 @@ export const ListaPopular = ({ image }) => {
             <div className="container mt-5">
                 <h3 style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }}>Popular En Colombia</h3>
 
-                <div className="d-flex gap-2">
+                <div className="d-flex gap-3">
                     <CardPopular img="./terror2.jpg" />
                     <CardPopular img="./terror3.jpg" />
                     <CardPopular img="./terror4.jpg" />

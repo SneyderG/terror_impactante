@@ -24,9 +24,9 @@ export const Home = () => {
 
 
         <div className="container mt-5">
-          <h3 style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }}>Popular En Colombia</h3>
+          <h3 style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }}>Popular En Iran</h3>
 
-          <div className="d-flex gap-2">
+          <div className="d-flex gap-3">
             <CardPopular img = "./star1.png"/>
             <CardPopular  img = "./star2.png" />
             <CardPopular  img = "./star3.jpg" />

@@ -43,6 +43,9 @@ export const Header = () => {
                             <li className="nav-item">
                                 <Link className='nav-link' to="/Terror" style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }} >Misterio</Link>
                             </li>
+                            <li className="nav-item">
+                                <Link className='nav-link' to="/Suspenso" style={{ color: "#ffffff", fontFamily: "'Terrorplate'", }} >Suspenso</Link>
+                            </li>
 
                         </ul>
                         <div>
