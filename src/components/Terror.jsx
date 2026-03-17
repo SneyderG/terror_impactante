@@ -9,7 +9,7 @@ export const Terror = ({ image }) => {
             <div
                 className=""
                 style={{
-                    backgroundImage: "url('/public/oficial.png')",
+                    backgroundImage: "url('./oficial.png')",
                     backgroundSize: "cover",
                     backgroundPosition: "center"
 

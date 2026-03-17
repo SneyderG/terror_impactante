@@ -8,7 +8,7 @@ export const Misterio = ({ image }) => {
             <div
                 className=""
                 style={{
-                    backgroundImage: "url('/public/hauntedd.png')",
+                    backgroundImage: "url('./hauntedd.png')",
                     backgroundSize: "cover",
                     backgroundPosition: "center"
 

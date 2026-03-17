@@ -10,7 +10,7 @@ export const Home = () => {
       <div
         className=""
         style={{
-          backgroundImage: "url('/public/star1.png')",
+          backgroundImage: "url('./star1.png')",
           backgroundSize: "cover",
           backgroundPosition: "center"
 

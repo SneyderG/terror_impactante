@@ -9,7 +9,7 @@ export const Suspenso = ({ image }) => {
             <div
                 className=""
                 style={{
-                    backgroundImage: "url('/public/suspenso1.png')",
+                    backgroundImage: "url('./suspenso1.png')",
                     backgroundSize: "cover",
                     backgroundPosition: "center"
 
